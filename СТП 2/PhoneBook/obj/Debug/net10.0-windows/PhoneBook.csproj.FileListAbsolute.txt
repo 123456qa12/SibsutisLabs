@@ -1,0 +1,16 @@
+C:\Users\Admin\Desktop\СТП\Lab11\PhoneBook\bin\Debug\net10.0-windows\PhoneBook.exe
+C:\Users\Admin\Desktop\СТП\Lab11\PhoneBook\bin\Debug\net10.0-windows\PhoneBook.deps.json
+C:\Users\Admin\Desktop\СТП\Lab11\PhoneBook\bin\Debug\net10.0-windows\PhoneBook.runtimeconfig.json
+C:\Users\Admin\Desktop\СТП\Lab11\PhoneBook\bin\Debug\net10.0-windows\PhoneBook.dll
+C:\Users\Admin\Desktop\СТП\Lab11\PhoneBook\bin\Debug\net10.0-windows\PhoneBook.pdb
+C:\Users\Admin\Desktop\СТП\Lab11\PhoneBook\obj\Debug\net10.0-windows\PhoneBook.Form1.resources
+C:\Users\Admin\Desktop\СТП\Lab11\PhoneBook\obj\Debug\net10.0-windows\PhoneBook.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\СТП\Lab11\PhoneBook\obj\Debug\net10.0-windows\PhoneBook.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\СТП\Lab11\PhoneBook\obj\Debug\net10.0-windows\PhoneBook.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\СТП\Lab11\PhoneBook\obj\Debug\net10.0-windows\PhoneBook.AssemblyInfo.cs
+C:\Users\Admin\Desktop\СТП\Lab11\PhoneBook\obj\Debug\net10.0-windows\PhoneBook.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\СТП\Lab11\PhoneBook\obj\Debug\net10.0-windows\PhoneBook.dll
+C:\Users\Admin\Desktop\СТП\Lab11\PhoneBook\obj\Debug\net10.0-windows\refint\PhoneBook.dll
+C:\Users\Admin\Desktop\СТП\Lab11\PhoneBook\obj\Debug\net10.0-windows\PhoneBook.pdb
+C:\Users\Admin\Desktop\СТП\Lab11\PhoneBook\obj\Debug\net10.0-windows\PhoneBook.genruntimeconfig.cache
+C:\Users\Admin\Desktop\СТП\Lab11\PhoneBook\obj\Debug\net10.0-windows\ref\PhoneBook.dll
